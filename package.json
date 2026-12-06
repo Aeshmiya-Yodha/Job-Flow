@@ -1,0 +1,9 @@
+{
+  "name": "jobflow-assistant",
+  "version": "1.0.0",
+  "description": "Local-first job search and application command center with public ATS adapters, durable SQLite log, approval inbox, and n8n webhook contracts",
+  "private": true,
+  "scripts": {
+    "start": "node --no-warnings server.js"
+  }
+}
